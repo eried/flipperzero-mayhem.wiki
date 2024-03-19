@@ -12,9 +12,9 @@ If you got the kit version, you should solder the headers and other parts. Check
 
 ## Version 2
 
-The procedure is the same for this version. The only difference is the extra 4x2 header you need to place.
+The procedure is the same for this version. The only difference is the extra 4x2 header you need to place:
 
-<img src='https://github.com/eried/flipperzero-mayhem/assets/1091420/8513f564-804c-4be2-a51e-b18d779ddf0e' width='320'>
+<img src='https://github.com/eried/flipperzero-mayhem/assets/1091420/8513f564-804c-4be2-a51e-b18d779ddf0e' width='420'>
 
 # Assembled version (just connect modules)
 
