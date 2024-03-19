@@ -10,3 +10,12 @@ There is prototyping sections for 3 pin sensors. Since this sensors can have any
 
 ![image](https://user-images.githubusercontent.com/1091420/220393104-cf95a437-c0b5-416b-9683-f42ba3f72614.png)
 
+## Version 2
+
+The same concepts apply on the version 2 with the exception that there is no prototyping area and each module is connected to their corresponding opposite side:
+
+<img src='https://github.com/eried/flipperzero-mayhem/assets/1091420/0b4ae731-540d-4474-943d-3bd4dc491c87' width='450'>
+
+# Complete pinout
+
+For a complete description of the pins, check the first steps on [how to make your DIY version](https://github.com/eried/flipperzero-mayhem/wiki/DIY-module) of the board.
