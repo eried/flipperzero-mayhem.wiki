@@ -1,10 +1,20 @@
 # Kit version (if you need to solder)
 
-If you got the kit version, you should solder the headers and other parts. Check how it should look [here](Versions). For detailed soldering instructions you can check the following video:
+> [!Tip]  
+> You can exclude the plastic headers and solder the components directly. Just consider that this procedure will be permanent and you need to trim the pins with a flush cutter in the back side
+
+If you got the kit version, you should solder the headers and other parts. Check how the PCB look [here](Versions). For detailed soldering instructions you can check the following video:
 
 [![Soldering](https://img.youtube.com/vi/TIRnX5cs8pY/0.jpg)](https://www.youtube.com/watch?v=TIRnX5cs8pY)
 
-_**Note:** Since I am lefty, maybe you should flip some of the instructions. Also, the longer leg in the capacitor is the positive._
+> [!Note]  
+> Since I am lefty, maybe you should flip some of the instructions. Also, the longer leg in the capacitor is the positive.
+
+## Version 2
+
+The procedure is the same for this version. The only difference is the extra 4x2 header you need to place.
+
+<img src='https://github.com/eried/flipperzero-mayhem/assets/1091420/8513f564-804c-4be2-a51e-b18d779ddf0e' width='320'>
 
 # Assembled version (just connect modules)
 
