@@ -8,13 +8,17 @@ The first time you access Marauder, it might be unresponsive and show the error 
 
 # 3V3 rail
 
+> [!Important]  
+> This does not apply on Version 2 of the board.
+
 Optionally, you could power the ESP32 via 3V3. This requires [to cut the 5V trace](PCB-and-pinout) in the PCB and put a solder joint on the pad that says 3V3. However, this is not recommended because the ESP32 might use more power than what the Flipper Zero can provide and produce problems. This is a limitation of the Flipper, and cannot be fixed.
 
 Consider this if you really want to use the 3V3 instead of 5V.
 
 # ESP32CAM extra GND
 
-**Note:** This does not apply to newer PCBs (from Mayhem v1.2), check if your PCB says N/A. Consider this only if you are making a DIY version.
+> [!Important]  
+> This does not apply to newer PCBs (from Mayhem v1.2), check if your PCB says N/A. Consider this only if you are making a DIY version.
 
 Some cameras have 3 GND pads (the original design) but others have reconnected that pin to something else, this interferes with the boot of the ESP32 if this pin is grounded. With a multitester, check if all the pads with the label GND are connected between them to isolate the problem.
 
