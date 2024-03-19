@@ -1,4 +1,7 @@
-You need to fork a Flipper Zero firmware for this step. I will use [Xtreme-Firmware](https://github.com/Flipper-XFW/Xtreme-Firmware).
+You need to fork a Flipper Zero firmware for this step. You need to use the same firmware you are using on the flipper, for example [Xtreme-Firmware](https://github.com/Flipper-XFW/Xtreme-Firmware) or [Momentum](https://github.com/Next-Flip/Momentum-Firmware).
+
+> [!NOTE]  
+> Some firmwares already include the apps
 
 1. Download (and unpack) the .zip or clone the Flipper Zero firmware repository
 
