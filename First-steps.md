@@ -14,7 +14,8 @@ This will give you access to the following features:
 Depending on your Flipper Zero firmware, you also need other .fap apps for:
 
 - NRF24 for sniffing and mousejacking (w/nrf24l01 module)
-- Other sensors (i.e. temperature/humidity/distance/movement/knock/buttons/etc)
+- Other sensors on v1 of the board (i.e. temperature/humidity/distance/movement/knock/buttons/etc)
+- Extended radio capabilities on v2 of the board with cc1101 module (switch from internal to external radio in your flipper's SubGHz settings menu)
 
 Check also:
 
