@@ -36,6 +36,6 @@ It is a good idea to add a piece of double side tape and secure the camera so it
 
 # Firmware update
 
-If you ever need to upload the firmware to the ESP32, you need to remember that you need to short IO0 and GND while pressing the reset button that is on the back of the ESP32. An easy way to do this is to place a pen with a metallic tip between those pins:
+If you ever need to upload the firmware to the ESP32, you need to remember that you need to short IO0 and GND while pressing the reset button that is on the back of the ESP32. An easy way to do this is to place a pen with a metallic tip between those pins, or use the pcb connections:
 
 ![image](https://user-images.githubusercontent.com/1091420/220084674-29188dca-d82f-4003-addf-233cfe5e2c14.png)
