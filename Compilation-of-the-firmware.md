@@ -1,3 +1,5 @@
+The following instructions will be using the [latest](https://www.arduino.cc/en/software) Arduino IDE. First step is to [install ESP32 on Arduino IDE](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html), this includes the board `AI Thinger ESP32-CAM` that we need. 
+
 Open `flipperzero-mayhem/esp32cam_marauder/esp32cam_marauder.ino` in Arduino IDE and compile it normally. Since this is a fork of marauder, you may get and error about `multiple definition of 'ieee80211_raw_frame_sanity_check'`, check the solution [here](https://github.com/justcallmekoko/ESP32Marauder/wiki/faq#multiple-definition-of-ieee80211_raw_frame_sanity_check).
 
 > [!Note]  
