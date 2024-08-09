@@ -7,6 +7,9 @@ You can easily create your DIY version of the board.
 
 2. Get all the hardware you need following this [list](Features)
 
+> [!Note]  
+> if you want to use an external antenna, please check [this](external-antenna)
+
 3. Install and wire everything (use 5V for the ESP32 and 3V for the extra module) in a [prototyping board](https://shop.flipperzero.one/products/proto-boards)
 
 > [!Note]  
