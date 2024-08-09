@@ -4,6 +4,7 @@
 ## User manual
 * [First steps](First-steps)
 * [Assembly](Assembly)
+   * [External antenna](external-antenna)
 * [Features](Features)
 * [Versions](Versions)
 * [Known issues](Known-issues)
