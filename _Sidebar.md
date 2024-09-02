@@ -10,6 +10,7 @@
 * [Known issues](Known-issues)
 * [Flipper faps](Flipper-faps)
    * [Marauder](Marauder)
+      * [Wardrive](Wardrive)
    * [Camera](Camera)
    * [Motion detection](Motion-detection)
    * [QR code reader](QR-code-reader)
