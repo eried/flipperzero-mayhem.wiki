@@ -23,7 +23,7 @@ You need the libraries listed on [esp32cam_marauder/libraries](https://github.co
 You can use the Arduino IDE library manager for fetching the latest of each library, except for the ones included as a folder in this repo.
 
 ## Board settings
-![image](https://github.com/eried/flipperzero-mayhem/assets/1091420/e9b9b991-cec4-4fee-948c-ae6a36cb90d3)
+![image](https://github.com/user-attachments/assets/d28f5803-4c9b-4e65-abd9-865b217d6b11)
 
 For some boards, the _Flash Mode_ should be **DIO**. If your ESP32 enters a bootloop, change _Flash Mode_ and try again.
 
