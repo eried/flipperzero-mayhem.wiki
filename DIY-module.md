@@ -1,4 +1,4 @@
-You can easily create your DIY version of the board. 
+You can easily create your DIY version of the board. If you want to produce your own PCB, use this [gerber files](https://github.com/eried/flipperzero-mayhem/tree/next/pcb), otherwise you can follow the instructions below and use a protoboard:
 
 1. First check the connections/pinout in [UberGuidoZ](https://github.com/UberGuidoZ/Flipper/blob/main/GPIO/ReadMe.md#documenting-adventures-with-the-gpio)'s repository, especially for the `ESP32CAM` and `NRF24`/`CC1101` modules.
 
