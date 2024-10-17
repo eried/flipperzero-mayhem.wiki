@@ -62,3 +62,7 @@ No more module swap, removed the prototyping area to add a secondary external mo
 Small revision on pcb holes, silkscreen and component positions.
 
 <img width="490" src="https://github.com/eried/flipperzero-mayhem/assets/1091420/6a96f557-6f96-41e0-94af-14a138791855">
+
+#### Version 2.1 (nov 2024)
+
+Published [gerber files](https://github.com/eried/flipperzero-mayhem/tree/next/pcb) for PCB production
