@@ -1,4 +1,4 @@
-To set up your Flipper Zero and the module firmware, simply follow [https://flipper.ried.cl/webinstaller](https://flipper.ried.cl/webinstaller/).
+To set up your Flipper Zero and the module firmware, simply click the webinstaller option here [https://flipper.ried.cl/](https://flipper.ried.cl/).
 
 This will give you access to the following features:
 
